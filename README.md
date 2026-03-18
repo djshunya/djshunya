@@ -1,16 +1,13 @@
-## Hi there 👋
+### 0.
 
-<!--
-**djshunya/djshunya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+The Mayans had a placeholder. The Babylonians had a gap. 
+But it was in the East that the void was given a value.
 
-Here are some ideas to get you started:
+*Shunya* (शून्य) — The genesis. The absolute potential. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+In the cosmos, it is the formless state. 
+In computer science, it is where arrays begin and reality is computed. 
+
+```typescript
+const origin: number = 0; 
+// Building everything from here.
